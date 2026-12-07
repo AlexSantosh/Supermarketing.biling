@@ -1,0 +1,12 @@
+
+========================================
+Customer: alex
+Membership: Yes
+Items purchased:
+oil | Qty: 3 | Price: 1520000.00 | GST: 28.00%
+oil | Qty: 2 | Price: 1200.00 | GST: 12.00%
+Subtotal: Rs. 4562400.00
+GST: Rs. 1277088.00
+Discount: Rs. 228120.00
+Final Amount: Rs. 5611368.00
+========================================
